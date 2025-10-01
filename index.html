@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <meta charset="UTF-8">
+  <title>Assignment 2</title>
+
+  <style>
+   
+    #hover:Hover {
+      background-color: rgb(217, 235, 15);
+      cursor: pointer;
+    }
+
+    a:Link {
+      color: green;
+      text-decoration: none;
+    }
+
+    a:Active {
+      color: red;
+    }
+
+    ul li:first-child {
+      font-weight: bold;
+      color: navy;
+    }
+
+    a:Visited { 
+      color: rgb(0, 128, 30); 
+      text-decoration: none; 
+    }
+
+    #first-line::first-line{
+      font-variant: small-caps;
+      color: rgb(255, 0, 212);
+    }
+  </style>
+
+<head>
+    <h1> Pseudo Selector</h1>
+</head>
+
+
+<body>
+  <article>
+    <ul>
+        <li> <h1> Hover me </h1> </li>
+    <p id= "hover" > Hover me to experience the demonstration</p>
+    <p>:Hover applies styles when the user hovers over an element with a pointing device, such as a mouse. It's commonly used for interactive elements like buttons and links.</p>
+ 
+  <li> <h1> Link</h1> </li>
+    <a href="https://www.amazon.com"> Amazon link </a>
+    <p>:Link applies styles to unvisited links. It's useful for distinguishing links that haven't been clicked yet.</p>
+
+    <li> <h1> Active</h1> </li>
+    <a href="https://nasa.org"> NASA CLICK HERE </a>
+    <p>:Active applies styles to links or buttons when they are being activated (clicked). It provides visual feedback during the interaction.</p>
+
+    <li> <h1> First Child</h1> </li>
+    <ol>
+      <li>Option one </li>
+      <li> Option two </li>
+    </ol>
+    <p>:First-child applies styles to the first child element of its parent. It's useful for targeting specific elements within a group.</p>
+
+       <li> <h1> Visited </h1> </li>
+        <a href="https://www.wikipedia.com">VISITED</a>
+        <p>:Visited applies styles to links that have been visited by the user. It helps users identify which links they have already clicked on.</p>
+
+    <li> <h1> First line</h1> </li>
+    <p id = "first-line">
+       This will show you how it works. The first line of this paragraph is styled differently from the rest of the text to highlight how the ::first-line selector works.
+    </ul>
+   </article>
+</body>
+</html>
